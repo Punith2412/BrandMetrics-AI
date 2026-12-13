@@ -1,6 +1,6 @@
 "use client";
 
-import { User } from "@/types";
+import { User, GeneratedContent } from "@/types";
 
 const USERS_KEY = "brandstory_users";
 const SESSION_KEY = "brandstory_session";
@@ -80,7 +80,7 @@ function getUsers(): User[] {
 }
 
 // Stories persistence
-export function saveStory(userId: string, story: any) {
+export function saveStory(userId: string, story: GeneratedContent) {
   const all = getAllStories();
   const userStories = all[userId] || [];
   userStories.unshift(story);
@@ -88,18 +88,18 @@ export function saveStory(userId: string, story: any) {
   localStorage.setItem(STORIES_KEY, JSON.stringify(all));
 }
 
-export function getUserStories(userId: string): any[] {
+export function getUserStories(userId: string): GeneratedContent[] {
   const all = getAllStories();
   return all[userId] || [];
 }
 
 export function deleteStory(userId: string, storyId: string) {
   const all = getAllStories();
-  all[userId] = (all[userId] || []).filter((s: any) => s.id !== storyId);
+  all[userId] = (all[userId] || []).filter((s: GeneratedContent) => s.id !== storyId);
   localStorage.setItem(STORIES_KEY, JSON.stringify(all));
 }
 
-function getAllStories(): Record<string, any[]> {
+function getAllStories(): Record<string, GeneratedContent[]> {
   if (typeof window === "undefined") return {};
   try {
     return JSON.parse(localStorage.getItem(STORIES_KEY) || "{}");
