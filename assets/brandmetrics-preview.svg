@@ -1,0 +1,45 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" rx="16" fill="#0B1120"/>
+  <rect x="24" y="20" width="1152" height="48" rx="10" fill="#111827" stroke="#1F2937"/>
+  <circle cx="52" cy="44" r="6" fill="#EF4444"/>
+  <circle cx="74" cy="44" r="6" fill="#F59E0B"/>
+  <circle cx="96" cy="44" r="6" fill="#10B981"/>
+  <text x="140" y="49" fill="#9CA3AF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14">brand-metrics-ai.vercel.app/create</text>
+  <rect x="24" y="88" width="1152" height="150" rx="14" fill="#111827" stroke="#312E81"/>
+  <text x="52" y="122" fill="#818CF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">BRAND DATA INSIGHTS</text>
+  <rect x="52" y="140" width="240" height="76" rx="10" fill="#1E293B"/>
+  <text x="72" y="168" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">IMPACT SCORE</text>
+  <text x="72" y="200" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">55 / 100</text>
+  <rect x="316" y="140" width="240" height="76" rx="10" fill="#1E293B"/>
+  <text x="336" y="168" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">TONE PROFILE</text>
+  <text x="336" y="200" fill="#38BDF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">37% Analytical</text>
+  <rect x="580" y="140" width="270" height="76" rx="10" fill="#1E293B"/>
+  <text x="600" y="168" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">LINKEDIN PREDICTIVE CTR</text>
+  <text x="600" y="200" fill="#A78BFA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">5.7% Est. CTR</text>
+  <rect x="874" y="140" width="274" height="76" rx="10" fill="#1E293B"/>
+  <text x="894" y="168" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">EXPORT FORMATS</text>
+  <text x="894" y="200" fill="#FBBF24" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">PDF Kit + CSV</text>
+  <rect x="24" y="258" width="564" height="236" rx="14" fill="#111827" stroke="#1F2937"/>
+  <text x="52" y="294" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">AI Brand Story &amp; Voice Engine</text>
+  <rect x="52" y="314" width="110" height="32" rx="8" fill="#4F46E5"/>
+  <text x="107" y="335" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Professional</text>
+  <rect x="174" y="314" width="90" height="32" rx="8" fill="#1E293B"/>
+  <text x="219" y="335" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Friendly</text>
+  <rect x="276" y="314" width="80" height="32" rx="8" fill="#1E293B"/>
+  <text x="316" y="335" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Bold</text>
+  <rect x="52" y="364" width="508" height="16" rx="4" fill="#1E293B"/>
+  <rect x="52" y="392" width="460" height="16" rx="4" fill="#1E293B"/>
+  <rect x="52" y="420" width="485" height="16" rx="4" fill="#1E293B"/>
+  <rect x="52" y="448" width="380" height="16" rx="4" fill="#1E293B"/>
+  <rect x="612" y="258" width="564" height="236" rx="14" fill="#111827" stroke="#1F2937"/>
+  <text x="640" y="294" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Multi-Platform Ads &amp; Pitch Deck</text>
+  <rect x="640" y="318" width="246" height="72" rx="10" fill="#1E293B"/>
+  <text x="658" y="346" fill="#38BDF8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">LinkedIn Ad</text>
+  <text x="658" y="370" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Cards + Spreadsheet + CSV</text>
+  <rect x="902" y="318" width="246" height="72" rx="10" fill="#1E293B"/>
+  <text x="920" y="346" fill="#F472B6" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Instagram Ad</text>
+  <text x="920" y="370" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">4.6% Predicted CTR</text>
+  <rect x="640" y="404" width="508" height="66" rx="10" fill="#1E293B"/>
+  <text x="658" y="434" fill="#34D399" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">60-Second Elevator Pitch &amp; 5-Slide Deck</text>
+  <text x="658" y="454" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Ready for investor &amp; enterprise presentations</text>
+</svg>
